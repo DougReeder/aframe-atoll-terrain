@@ -3,7 +3,7 @@
 
 import ImprovedNoise from './ImprovedNoise';
 
-AFRAME.registerGeometry('atoll-terrain', {
+export default AFRAME.registerGeometry('atoll-terrain', {
     schema: {
         elevationBias: {type: 'number', default: 0},
         plateauRadius: {type: 'number', default: 10, min: 0},

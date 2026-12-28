@@ -4,7 +4,7 @@
 import vertexShader from './vertex-color+noise-vert.glsl'
 import fragmentShader from './vertex-color+noise-frag.glsl'
 
-AFRAME.registerShader('vertex-color+noise', {
+export default AFRAME.registerShader('vertex-color+noise', {
     schema: {
         sunPosition: {type: 'vec3', default: {x:-1.0, y:1.0, z:-1.0}},
         timeMsec: {type: 'time', is: 'uniform'}

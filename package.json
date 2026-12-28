@@ -28,8 +28,8 @@
   },
   "homepage": "https://github.com/DougReeder/aframe-atoll-terrain#readme",
   "devDependencies": {
-    "webpack": "^4.29.6",
-    "webpack-cli": "^3.3.12",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^7.3.4",
     "webpack-glsl-loader": "^1.0.1"
   }
 }
